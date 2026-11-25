@@ -1,0 +1,1 @@
+Optional folder for genuine project screenshots or approved images. The presentation currently uses CSS-built visuals and does not require image files.

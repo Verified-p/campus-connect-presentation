@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090f1f">
+  <meta name="description" content="Campus Connect — Campus Lost and Found System | HCI Project Presentation">
+  <title>Campus Connect | HCI Final Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Campus Connect home"><span class="brand-mark">C</span><span>CAMPUS<span class="brand-light">CONNECT</span></span></a>
+    <div class="topbar-right"><span class="course-tag">HUMAN COMPUTER INTERACTION</span><button class="icon-btn" id="overviewBtn" title="Slide overview" aria-label="Slide overview">▦</button><button class="icon-btn" id="fullscreenBtn" title="Full screen" aria-label="Full screen">⛶</button></div>
+  </header>
+
+  <main id="deck" class="deck" aria-live="polite">
+    <section class="slide active hero-slide" data-title="Campus Connect">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> HCI PROJECT PRESENTATION</div>
+        <h1>Lost something?<br><span class="gradient-text">Find your way back.</span></h1>
+        <p class="hero-sub">A campus lost-and-found system designed to make reporting, discovering and recovering belongings easier for the university community.</p>
+        <div class="hero-meta"><span class="meta-pill">Kisii University</span><span class="meta-pill">CAMPUS CONNECT</span></div>
+        <div class="team-preview"><span class="avatar-stack"><i>A</i><i>O</i><i>S</i><i>G</i><i>L</i></span><span>Presented by the Campus Connect team</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="phone-card">
+          <div class="phone-top"><span></span><span></span><span></span></div>
+          <div class="phone-title">Campus Connect <b>⌕</b></div>
+          <div class="phone-search">⌕ &nbsp; Search for an item...</div>
+          <div class="phone-label">RECENT LISTINGS</div>
+          <div class="item-row"><div class="item-icon blue">▣</div><div><b>Student ID</b><small>Found · Library area</small></div><span class="status found">FOUND</span></div>
+          <div class="item-row"><div class="item-icon purple">◉</div><div><b>Wireless earbuds</b><small>Lost · Lecture hall</small></div><span class="status lost">LOST</span></div>
+          <div class="item-row"><div class="item-icon orange">▤</div><div><b>Notebook</b><small>Found · ICT block</small></div><span class="status found">FOUND</span></div>
+          <div class="phone-action">＋ &nbsp; Report an item</div>
+        </div>
+        <div class="float-chip chip-top"><span class="chip-icon">⌕</span><span><b>Search smarter</b><small>Find matching listings</small></span></div>
+        <div class="float-chip chip-bottom"><span class="chip-icon green">✓</span><span><b>Safer recovery</b><small>Ownership verification</small></span></div>
+      </div>
+      <div class="hero-footer"><span>01 / 12</span><span>DESIGNED FOR CAMPUS LIFE</span></div>
+    </section>
+
+    <section class="slide" data-title="The problem">
+      <div class="section-kicker">01 — CHALLENGE IDENTIFICATION</div><h2>A small loss can cause a <span class="gradient-text">big disruption.</span></h2>
+      <p class="lead">Students and staff can lose essential belongings around campus, but information about lost and found items is often scattered across informal channels.</p>
+      <div class="problem-layout">
+        <div class="problem-visual">
+          <div class="lost-circle"><span class="magnify">⌕</span><b>Where is it?</b><small>Searching without one central place</small></div>
+          <span class="scatter s1">WhatsApp groups</span><span class="scatter s2">Ask around</span><span class="scatter s3">Security office</span><span class="scatter s4">Friends & classmates</span>
+          <div class="scatter-line l1"></div><div class="scatter-line l2"></div><div class="scatter-line l3"></div>
+        </div>
+        <div class="pain-list">
+          <article class="pain-card"><span class="pain-no">01</span><div><b>Scattered information</b><p>Reports may be spread across conversations, offices and personal networks.</p></div></article>
+          <article class="pain-card"><span class="pain-no">02</span><div><b>Hard to connect owners and finders</b><p>A person who finds an item may not know how to reach its rightful owner.</p></div></article>
+          <article class="pain-card"><span class="pain-no">03</span><div><b>Time, stress and disruption</b><p>Searching can interrupt learning and create uncertainty or financial loss.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Understanding users">
+      <div class="section-kicker">02 — PROBLEM DISCOVERY</div><h2>Start with people, <span class="gradient-text">not assumptions.</span></h2>
+      <p class="lead">The group used open-ended conversations to understand how students experience lost-and-found situations and what support they need.</p>
+      <div class="research-grid">
+        <div class="research-card large"><div class="research-icon">◌</div><span class="card-label">RESEARCH APPROACH</span><h3>Open-ended conversations</h3><p>Students were invited to describe what they do when an item goes missing, how they return found items and what makes the process difficult.</p><div class="research-tags"><span>Listening</span><span>Exploration</span><span>Context</span></div></div>
+        <div class="research-card"><div class="research-icon">⌖</div><span class="card-label">RESEARCH SETTING</span><h3>Kisii University</h3><p>ICT Ground Floor and Old Amphitheatre.</p><small>3 October 2026</small></div>
+        <div class="research-card"><div class="research-icon">◎</div><span class="card-label">AREAS EXPLORED</span><h3>Everyday experiences</h3><ul class="clean-list"><li>How people search</li><li>How found items are returned</li><li>Communication challenges</li><li>Ideas for improvement</li></ul></div>
+      </div>
+      <div class="insight-strip"><span class="insight-mark">“</span><p>Understanding the existing experience helped the team define a solution around users’ actual needs.</p></div>
+    </section>
+
+    <section class="slide" data-title="Research findings">
+      <div class="section-kicker">03 — SYNTHESIS & INSIGHTS</div><h2>What users <span class="gradient-text">need most.</span></h2>
+      <p class="lead">The discovery work highlighted a need for a more convenient, organised and trustworthy way to share information about belongings.</p>
+      <div class="findings-grid">
+        <article class="finding"><div class="finding-top"><span class="finding-icon">⌕</span><span class="finding-index">INSIGHT 01</span></div><h3>Easy reporting</h3><p>People need a straightforward way to describe an item they have lost or found.</p></article>
+        <article class="finding"><div class="finding-top"><span class="finding-icon">▤</span><span class="finding-index">INSIGHT 02</span></div><h3>Useful item details</h3><p>Descriptions and identifying information help people recognise relevant listings.</p></article>
+        <article class="finding"><div class="finding-top"><span class="finding-icon">⇄</span><span class="finding-index">INSIGHT 03</span></div><h3>Better connection</h3><p>Owners and finders need a practical way to connect through a shared channel.</p></article>
+        <article class="finding"><div class="finding-top"><span class="finding-icon">⬡</span><span class="finding-index">INSIGHT 04</span></div><h3>Privacy and verification</h3><p>People need confidence that claims are handled carefully and belongings reach the rightful owner.</p></article>
+      </div>
+      <div class="bottom-note"><span class="note-dot"></span> These are qualitative themes from the discovery work, not statistical estimates.</div>
+    </section>
+
+    <section class="slide" data-title="Our solution">
+      <div class="section-kicker">04 — PROPOSED SOLUTION</div><h2>One campus. One place to <span class="gradient-text">reconnect.</span></h2>
+      <p class="lead">Campus Connect is a proposed web-based platform that brings lost-and-found information into one organised space for the university community.</p>
+      <div class="solution-layout">
+        <div class="solution-copy">
+          <div class="solution-statement"><span class="solution-check">✓</span><div><b>Report</b><small>Share details of a lost or found item.</small></div></div>
+          <div class="solution-statement"><span class="solution-check">✓</span><div><b>Discover</b><small>Browse listings and narrow results with search and filters.</small></div></div>
+          <div class="solution-statement"><span class="solution-check">✓</span><div><b>Reconnect</b><small>Initiate a claim and follow the recovery process.</small></div></div>
+          <div class="solution-statement"><span class="solution-check">✓</span><div><b>Verify</b><small>Support responsible ownership checks before handover.</small></div></div>
+        </div>
+        <div class="solution-visual"><div class="central-node"><span>CC</span><b>Campus<br>Connect</b></div><div class="node n-report">＋<small>Report</small></div><div class="node n-search">⌕<small>Search</small></div><div class="node n-claim">◇<small>Claim</small></div><div class="node n-verify">✓<small>Verify</small></div><div class="connection c1"></div><div class="connection c2"></div><div class="connection c3"></div><div class="connection c4"></div></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Ideation and design">
+      <div class="section-kicker">05 — IDEATION</div><h2>Turning user needs into <span class="gradient-text">design direction.</span></h2>
+      <p class="lead">The team organised recurring needs into design opportunities and considered how a central platform could support the full item-recovery journey.</p>
+      <div class="ideation-flow">
+        <div class="ideation-step"><span class="step-symbol">◉</span><span class="step-label">USER NEED</span><h3>Make it easy</h3><p>Reduce the effort required to report and search.</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="ideation-step"><span class="step-symbol">✳</span><span class="step-label">DESIGN IDEA</span><h3>Keep it organised</h3><p>Use clear categories, details and filters.</p></div>
+        <div class="flow-arrow">→</div>
+        <div class="ideation-step"><span class="step-symbol">◇</span><span class="step-label">DESIGN RESPONSE</span><h3>Build trust</h3><p>Include a claim and ownership-verification process.</p></div>
+      </div>
+      <div class="hmw-panel"><span class="card-label">HOW MIGHT WE…?</span><p>…help members of the university community report, find and safely recover lost belongings through one convenient and reliable platform?</p></div>
+      <div class="design-principles"><span>Clarity</span><span>Accessibility</span><span>Consistency</span><span>Privacy</span><span>Trust</span></div>
+    </section>
+
+    <section class="slide" data-title="System features">
+      <div class="section-kicker">06 — CORE FEATURES</div><h2>Designed around the <span class="gradient-text">recovery journey.</span></h2>
+      <p class="lead">The proposed feature set supports both sides of the process: the person searching for an item and the person who has found one.</p>
+      <div class="features-grid">
+        <article class="feature-card"><span class="feature-icon blue">↗</span><div><h3>Report lost item</h3><p>Describe an item that is missing and share relevant details.</p></div><span class="feature-num">01</span></article>
+        <article class="feature-card"><span class="feature-icon violet">＋</span><div><h3>Report found item</h3><p>Record an item that has been found on campus.</p></div><span class="feature-num">02</span></article>
+        <article class="feature-card"><span class="feature-icon cyan">⌕</span><div><h3>Browse and search</h3><p>Explore listings using keywords and useful filters.</p></div><span class="feature-num">03</span></article>
+        <article class="feature-card"><span class="feature-icon orange">▧</span><div><h3>Item details</h3><p>View descriptions, categories, locations, dates and photos.</p></div><span class="feature-num">04</span></article>
+        <article class="feature-card"><span class="feature-icon green">◇</span><div><h3>Ownership claims</h3><p>Initiate a claim when a listing may match a missing item.</p></div><span class="feature-num">05</span></article>
+        <article class="feature-card"><span class="feature-icon pink">✓</span><div><h3>Verification and tracking</h3><p>Support ownership checks and follow claim/report status.</p></div><span class="feature-num">06</span></article>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Prototype design">
+      <div class="section-kicker">07 — PROTOTYPING</div><h2>Make the idea <span class="gradient-text">visible and testable.</span></h2>
+      <p class="lead">The prototype translates the proposed experience into an interface that users and reviewers can inspect and discuss.</p>
+      <div class="prototype-layout">
+        <div class="browser-mock">
+          <div class="browser-bar"><div class="browser-dots"><i></i><i></i><i></i></div><div class="browser-address">campusconnect / home</div><span>•••</span></div>
+          <div class="mock-app">
+            <div class="mock-nav"><b><span class="mini-logo">C</span> CampusConnect</b><span>Home&nbsp;&nbsp; Browse items&nbsp;&nbsp; How it works</span><button>Sign in</button></div>
+            <div class="mock-hero"><div><small>WELCOME TO CAMPUS CONNECT</small><h3>Lost something<br><em>on campus?</em></h3><p>A simpler way to report, search and reconnect with your belongings.</p><div class="mock-buttons"><b>Report an item</b><span>Browse listings →</span></div></div><div class="mock-illustration"><div class="mock-orbit"></div><div class="mock-box">⌕</div><span class="mock-bubble b-a">ID CARD</span><span class="mock-bubble b-b">FOUND</span></div></div>
+            <div class="mock-bottom"><b>How Campus Connect helps</b><div><span>＋ Report</span><span>⌕ Discover</span><span>✓ Recover</span></div></div>
+          </div>
+        </div>
+        <div class="prototype-notes"><div class="prototype-note"><span>01</span><div><b>Clear entry points</b><p>Make lost and found reporting easy to locate.</p></div></div><div class="prototype-note"><span>02</span><div><b>Understandable content</b><p>Use familiar labels and concise instructions.</p></div></div><div class="prototype-note"><span>03</span><div><b>Visible actions</b><p>Help users understand what they can do next.</p></div></div><div class="prototype-disclaimer">Illustrative interface view for explaining the proposed design. Refer to the project prototype for its actual implemented state.</div></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="User testing">
+      <div class="section-kicker">08 — USER TESTING & FEEDBACK</div><h2>Put the design in front of <span class="gradient-text">real users.</span></h2>
+      <p class="lead">The low-level prototype was taken back to users for a short evaluation focused on how understandable and useful the proposed experience appeared.</p>
+      <div class="testing-layout">
+        <div class="testing-steps">
+          <div class="test-step"><span>1</span><div><b>Introduce the prototype</b><p>Explain the purpose and allow users to explore the design.</p></div></div>
+          <div class="test-step"><span>2</span><div><b>Observe interaction</b><p>Pay attention to navigation, interpretation and areas of hesitation.</p></div></div>
+          <div class="test-step"><span>3</span><div><b>Invite feedback</b><p>Use questions and discussion to understand opinions and suggestions.</p></div></div>
+          <div class="test-step"><span>4</span><div><b>Identify improvements</b><p>Use the feedback to guide the next design iteration.</p></div></div>
+        </div>
+        <div class="testing-focus"><span class="card-label">USABILITY GOALS CONSIDERED</span><div class="goal-grid"><span><b>01</b> Effectiveness</span><span><b>02</b> Efficiency</span><span><b>03</b> Utility</span><span><b>04</b> Safety</span><span><b>05</b> Learnability</span><span><b>06</b> Memorability</span></div><div class="feedback-callout"><span>“</span><p>Testing helps reveal where the design is clear, where it creates difficulty and what should improve.</p></div></div>
+      </div>
+      <div class="bottom-note"><span class="note-dot"></span> Present actual participant observations and feedback from your group's test when discussing specific outcomes.</div>
+    </section>
+
+    <section class="slide" data-title="Evaluation and improvements">
+      <div class="section-kicker">09 — EVALUATION & ITERATION</div><h2>Good design improves through <span class="gradient-text">feedback.</span></h2>
+      <p class="lead">The evaluation is a checkpoint, not the end of the design process. The next iteration should respond to what users found clear, confusing or missing.</p>
+      <div class="iteration-grid">
+        <div class="iteration-column"><span class="iteration-label">EVALUATE</span><h3>What to examine</h3><ul><li>Can users identify how to report an item?</li><li>Can they understand a listing?</li><li>Can they find the next step?</li><li>Do they understand how claims are handled?</li></ul></div>
+        <div class="iteration-middle">→</div>
+        <div class="iteration-column highlighted"><span class="iteration-label">REFINE</span><h3>Areas to strengthen</h3><ul><li>Improve labels and instructions.</li><li>Make search and filters easier to use.</li><li>Clarify claim and verification steps.</li><li>Strengthen privacy and status feedback.</li></ul></div>
+        <div class="iteration-middle">→</div>
+        <div class="iteration-column"><span class="iteration-label">VALIDATE</span><h3>Test again</h3><ul><li>Check revised tasks with users.</li><li>Observe whether difficulties reduce.</li><li>Confirm that key needs are supported.</li><li>Continue iterating before deployment.</li></ul></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Conclusion">
+      <div class="section-kicker">10 — CONCLUSION</div><h2>A more organised path from <span class="gradient-text">lost to found.</span></h2>
+      <p class="lead">Campus Connect demonstrates how a human-centred design process can turn a familiar campus challenge into a structured digital-service concept.</p>
+      <div class="conclusion-grid">
+        <div class="conclusion-card"><span>01</span><b>Understand</b><p>Explore the real experiences and needs of the campus community.</p></div>
+        <div class="conclusion-card"><span>02</span><b>Design</b><p>Translate insights into a clear, useful and trustworthy experience.</p></div>
+        <div class="conclusion-card"><span>03</span><b>Test</b><p>Use feedback to identify issues and guide improvements.</p></div>
+      </div>
+      <div class="impact-line"><span class="impact-icon">✦</span><p><b>Our goal:</b> make it easier for members of the university community to report, locate and recover belongings.</p></div>
+      <div class="closing-team"><span>THE CAMPUS CONNECT TEAM</span><div>Andre Otieno <i>·</i> Osano David <i>·</i> Salome Mwende <i>·</i> George Ceasar <i>·</i> Lazarus Gomit</div></div>
+    </section>
+
+    <section class="slide final-slide" data-title="Thank you">
+      <div class="thank-orb"><span>CC</span></div><div class="section-kicker">CAMPUS CONNECT · KISII UNIVERSITY</div><h2>Thank you.</h2><p class="thank-sub">Questions & discussion</p><div class="thank-rule"></div><p class="thank-caption">LOST SOMETHING? FIND YOUR WAY BACK.</p><div class="thank-footer">HUMAN COMPUTER INTERACTION PROJECT PRESENTATION</div>
+    </section>
+  </main>
+
+  <div class="bottom-controls">
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="control-row"><div class="slide-label"><span id="slideNumber">01</span><span class="slash">/</span><span id="slideTotal">12</span><span class="current-title" id="currentTitle">Campus Connect</span></div><div class="nav-controls"><button class="nav-btn" id="prevBtn" aria-label="Previous slide">←</button><button class="nav-btn next" id="nextBtn" aria-label="Next slide">→</button></div><div class="keyboard-hint">USE <kbd>←</kbd> <kbd>→</kbd> TO NAVIGATE</div></div>
+  </div>
+
+  <div class="overview-overlay" id="overviewOverlay" aria-hidden="true"><div class="overview-panel"><div class="overview-head"><div><span class="section-kicker">PRESENTATION OVERVIEW</span><h3>Choose a slide</h3></div><button class="icon-btn" id="closeOverview" aria-label="Close overview">✕</button></div><div class="overview-grid" id="overviewGrid"></div></div></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
