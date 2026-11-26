@@ -126,19 +126,107 @@
       </div>
     </section>
 
-    <section class="slide" data-title="Prototype design">
-      <div class="section-kicker">07 — PROTOTYPING</div><h2>Make the idea <span class="gradient-text">visible and testable.</span></h2>
-      <p class="lead">The prototype translates the proposed experience into an interface that users and reviewers can inspect and discuss.</p>
+<section class="slide" data-title="Prototype design">
+      <div class="section-kicker">07 — PROTOTYPING</div>
+      <h2>Make the idea <span class="gradient-text">visible and testable.</span></h2>
+      <p class="lead">The prototype translates the Kisii University Property Recovery Portal into a clear, testable interface that students, staff, and reviewers can inspect.</p>
+
       <div class="prototype-layout">
         <div class="browser-mock">
-          <div class="browser-bar"><div class="browser-dots"><i></i><i></i><i></i></div><div class="browser-address">campusconnect / home</div><span>•••</span></div>
-          <div class="mock-app">
-            <div class="mock-nav"><b><span class="mini-logo">C</span> CampusConnect</b><span>Home&nbsp;&nbsp; Browse items&nbsp;&nbsp; How it works</span><button>Sign in</button></div>
-            <div class="mock-hero"><div><small>WELCOME TO CAMPUS CONNECT</small><h3>Lost something<br><em>on campus?</em></h3><p>A simpler way to report, search and reconnect with your belongings.</p><div class="mock-buttons"><b>Report an item</b><span>Browse listings →</span></div></div><div class="mock-illustration"><div class="mock-orbit"></div><div class="mock-box">⌕</div><span class="mock-bubble b-a">ID CARD</span><span class="mock-bubble b-b">FOUND</span></div></div>
-            <div class="mock-bottom"><b>How Campus Connect helps</b><div><span>＋ Report</span><span>⌕ Discover</span><span>✓ Recover</span></div></div>
+          <!-- Browser Window Chrome -->
+          <div class="browser-bar">
+            <div class="browser-dots"><i></i><i></i><i></i></div>
+            <div class="browser-address">lostandfound.kisiiuniversity.ac.ke / home</div>
+            <span>•••</span>
+          </div>
+
+          <!-- Kisii University Portal Mockup -->
+          <div class="mock-app kisii-portal-mock">
+            <!-- Top Utility Strip -->
+            <div class="ku-top-strip">
+              <span>🛡 Official Kisii University Campus Security &amp; Property Recovery Desk</span>
+              <span>📞 +254 58 2030161 &nbsp;•&nbsp; 📍 Main Administration Block</span>
+            </div>
+
+            <!-- Main Navigation Bar -->
+            <div class="ku-navbar">
+              <div class="ku-brand">
+                <span class="ku-crest">KU</span>
+                <div>
+                  <strong>Kisii University</strong>
+                  <small>LOST &amp; FOUND PORTAL</small>
+                </div>
+              </div>
+              <div class="ku-nav-links">
+                <span class="active">⌂ Home</span>
+                <span>⌕ Browse Items</span>
+                <span>⊕ Report Item</span>
+                <span>⛁ Dashboards ▾</span>
+                <span>Services</span>
+                <span>Campus Security</span>
+              </div>
+              <div class="ku-auth-actions">
+                <span class="ku-login">Log In</span>
+                <button class="ku-register-btn">Register</button>
+              </div>
+            </div>
+
+            <!-- Hero Section -->
+            <div class="ku-hero">
+              <div class="ku-hero-overlay"></div>
+              <div class="ku-hero-content">
+                <div class="ku-pill-badge">🏛 KISII UNIVERSITY PROPERTY RECOVERY DESK</div>
+                <h3>Find What You Lost on <span class="ku-gold-text">Campus</span></h3>
+                <p>Official property recovery portal for Kisii University students, faculty, and campus staff. Report lost items, register found property, and securely claim belongings.</p>
+
+                <!-- Search Bar -->
+                <div class="ku-search-box">
+                  <span class="ku-search-placeholder">⌕ &nbsp;Search items (e.g., HP Laptop, Student ID, Keys)...</span>
+                  <button class="ku-search-btn">⌕ Search Items</button>
+                </div>
+
+                <div class="ku-auth-note">
+                  An account is required to browse and search items. <u>Sign In</u> or <u>Register</u>
+                </div>
+
+                <!-- Quick Action Buttons -->
+                <div class="ku-quick-actions">
+                  <div class="ku-action-btn ku-btn-green">⊕ Report Found Item <span class="ku-tag">Public</span></div>
+                  <div class="ku-action-btn ku-btn-green">▲ Report Lost Item <span class="ku-tag">Public</span></div>
+                  <div class="ku-action-btn ku-btn-slate">🔒 Browse Items (Login Required)</div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="prototype-notes"><div class="prototype-note"><span>01</span><div><b>Clear entry points</b><p>Make lost and found reporting easy to locate.</p></div></div><div class="prototype-note"><span>02</span><div><b>Understandable content</b><p>Use familiar labels and concise instructions.</p></div></div><div class="prototype-note"><span>03</span><div><b>Visible actions</b><p>Help users understand what they can do next.</p></div></div><div class="prototype-disclaimer">Illustrative interface view for explaining the proposed design. Refer to the project prototype for its actual implemented state.</div></div>
+
+        <!-- Prototype Design Notes -->
+        <div class="prototype-notes">
+          <div class="prototype-note">
+            <span>01</span>
+            <div>
+              <b>Public reporting entry points</b>
+              <p>Allow anyone on campus to report found or lost property immediately without login barriers.</p>
+            </div>
+          </div>
+          <div class="prototype-note">
+            <span>02</span>
+            <div>
+              <b>Verified institutional trust</b>
+              <p>Anchored in Kisii University branding and Campus Security contact details for legitimacy.</p>
+            </div>
+          </div>
+          <div class="prototype-note">
+            <span>03</span>
+            <div>
+              <b>Controlled item browsing</b>
+              <p>Protect sensitive item details by requiring student or staff authentication to search listings.</p>
+            </div>
+          </div>
+          <div class="prototype-disclaimer">
+            Interface preview modeled directly on the implemented Kisii University Lost &amp; Found Portal homepage.
+          </div>
+        </div>
       </div>
     </section>
 
